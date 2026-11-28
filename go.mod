@@ -1,3 +1,3 @@
 module github.com/telesma-app/bertlv
 
-go 1.27.3
+go 1.26.0
